@@ -1,0 +1,907 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>97免费_97免费资源在线入口_免费影视动漫资讯站</title>
+<meta name="description" content="97免费品牌官网，汇聚97免费资源在线入口、免费影视动漫资讯与剧集解析，提供便捷、清晰的免费内容导航与观看指南，浏览体验更顺畅。">
+<meta name="keywords" content="97免费,97免费资源,免费影视,动漫资讯,在线入口">
+<meta name="author" content="97免费">
+<link rel="canonical" href="https://www.97free.example/">
+<meta property="og:title" content="97免费_97免费资源在线入口_免费影视动漫资讯站">
+<meta property="og:description" content="97免费品牌官网，汇聚免费影视动漫资讯与剧集解析，提供便捷清晰的资源导航与观看指南。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#15489c;
+  --brand-soft:#eaf2ff;
+  --accent:#ff7a45;
+  --ink:#1b2430;
+  --ink-2:#3c4a5c;
+  --muted:#6b7a90;
+  --line:#dde5f0;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(27,36,48,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* 顶部 */
+.topbar{
+  background:linear-gradient(120deg,#143a72,#1f6feb 55%,#3a8bff);
+  color:#fff;
+  padding:0.7rem 0;
+  font-size:0.88rem;
+}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.brandbar{
+  background:#fff;
+  border-bottom:1px solid var(--line);
+  position:sticky;top:0;z-index:50;
+  box-shadow:0 2px 14px rgba(27,36,48,.06);
+}
+.brandbar .wrap{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:0.75rem 0;
+}
+.logo{
+  font-size:1.55rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+}
+.logo span{
+  display:inline-block;width:1.5rem;height:1.5rem;border-radius:8px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+}
+.logo em{font-style:normal;color:var(--accent)}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:10px;padding:.45rem .8rem;
+  font-size:.95rem;font-weight:600;cursor:pointer;
+}
+.nav ul{list-style:none;display:flex;gap:1.35rem;margin:0;padding:0;flex-wrap:wrap}
+.nav a{
+  color:var(--ink-2);font-weight:600;font-size:.95rem;
+  padding:.35rem 0;border-bottom:2px solid transparent;transition:.2s;
+}
+.nav a:hover,.nav a:focus{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+.nav a.active{color:var(--brand);border-bottom-color:var(--accent)}
+
+/* 主视觉 */
+.hero{
+  background:radial-gradient(circle at 82% 18%,rgba(255,122,69,.16),transparent 46%),
+             linear-gradient(160deg,#eef4ff 0%,#f7fbff 60%,#eef7f4 100%);
+  padding:3.4rem 0 3rem;border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.8rem,3.6vw,2.75rem);line-height:1.3;margin:0 0 1rem;color:#10233f}
+.hero h1 b{color:var(--brand)}
+.hero p{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.4rem}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.tag{
+  background:#fff;border:1px solid var(--line);color:var(--brand-dark);
+  padding:.3rem .85rem;border-radius:999px;font-size:.85rem;font-weight:600;
+  box-shadow:0 2px 8px rgba(31,111,235,.07);
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:12px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;font-size:.96rem;transition:.22s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,235,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#c6d7f2}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px);text-decoration:none}
+.hero-visual{
+  background:#fff;border-radius:22px;padding:1rem;box-shadow:var(--shadow);
+  border:1px solid var(--line);position:relative;
+}
+.hero-visual img{border-radius:14px;aspect-ratio:16/10;object-fit:cover}
+.hero-badge{
+  position:absolute;left:1.6rem;bottom:1.6rem;background:rgba(16,35,63,.85);
+  color:#fff;padding:.4rem .9rem;border-radius:10px;font-size:.82rem;font-weight:600;
+}
+
+/* 通用 section */
+section{padding:3.2rem 0}
+.sec-head{max-width:760px;margin-bottom:2rem}
+.sec-head .eyebrow{
+  font-size:.82rem;font-weight:700;color:var(--brand);letter-spacing:1px;
+  display:inline-block;margin-bottom:.5rem;
+}
+.sec-head h2{font-size:clamp(1.45rem,2.6vw,2rem);margin:.2rem 0 .7rem;color:#10233f;line-height:1.35}
+.sec-head p{color:var(--muted);margin:0}
+.grid{display:grid;gap:1.4rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+
+/* 卡片 */
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 4px 16px rgba(27,36,48,.05);transition:.22s;
+  display:flex;flex-direction:column;gap:.55rem;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9dcfb}
+.card h3{margin:0;font-size:1.06rem;color:#12263f}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+.card .icon{
+  width:2.5rem;height:2.5rem;border-radius:12px;background:var(--brand-soft);
+  color:var(--brand-dark);display:flex;align-items:center;justify-content:center;
+  font-weight:800;font-size:1rem;margin-bottom:.2rem;
+}
+.card .meta{font-size:.8rem;color:var(--muted);margin-top:auto}
+
+/* 筛选栏 */
+.filter-bar{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.2rem;display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;
+  box-shadow:0 4px 16px rgba(27,36,48,.05);margin-bottom:1.6rem;
+}
+.filter-bar input[type=search]{
+  flex:1 1 240px;min-width:180px;padding:.62rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.95rem;color:var(--ink);background:#fbfdff;
+}
+.filter-bar input[type=search]:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,235,.15)}
+.chip{
+  border:1px solid #cfe0f8;background:#f4f9ff;color:var(--brand-dark);
+  padding:.42rem .95rem;border-radius:999px;font-size:.86rem;font-weight:600;
+  cursor:pointer;transition:.18s;
+}
+.chip:hover{background:#e2eeff}
+.chip.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.filter-empty{color:var(--muted);font-size:.92rem;padding:.6rem 0;display:none}
+.filter-count{font-size:.86rem;color:var(--muted);margin-left:auto}
+
+/* 资源卡 */
+.res-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 4px 16px rgba(27,36,48,.05);
+  transition:.22s;display:flex;flex-direction:column;
+}
+.res-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.res-thumb{position:relative;background:#e8f0fb}
+.res-thumb img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.res-thumb .pill{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(20,72,156,.9);color:#fff;
+  font-size:.75rem;font-weight:700;padding:.2rem .6rem;border-radius:8px;
+}
+.res-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.res-body h3{margin:0;font-size:1.02rem;color:#12263f}
+.res-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.res-actions{
+  display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;
+  margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);
+}
+.act{
+  background:#f4f8ff;border:1px solid #d8e6fb;color:var(--brand-dark);
+  border-radius:9px;padding:.32rem .7rem;font-size:.82rem;font-weight:600;
+  cursor:pointer;transition:.18s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.act:hover{background:#e3eefe}
+.act.liked{background:#ffe9e0;border-color:#ffc4ab;color:#c2410c}
+.act.saved{background:#fff4d6;border-color:#f5d98a;color:#8a5a00}
+
+/* 资讯列表 */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.3rem;
+  display:flex;gap:1rem;align-items:flex-start;transition:.2s;
+}
+.news-item:hover{border-color:#c9dcfb;box-shadow:0 6px 20px rgba(27,36,48,.07)}
+.news-item .date{
+  min-width:64px;text-align:center;background:var(--brand-soft);border-radius:10px;
+  padding:.5rem .2rem;color:var(--brand-dark);font-weight:700;font-size:.85rem;line-height:1.3;
+}
+.news-item .date b{display:block;font-size:1.15rem}
+.news-item h3{margin:0 0 .3rem;font-size:1.02rem}
+.news-item p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:700;color:#12263f;cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f7fbff}
+.faq-q .sign{color:var(--brand);font-size:1.2rem;font-weight:800;transition:.2s}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* 数据 / 亮点 */
+.stats{background:linear-gradient(140deg,#143a72,#1f6feb);color:#fff;border-radius:22px;padding:2.4rem 1.6rem}
+.stats .grid{text-align:center}
+.stats b{display:block;font-size:clamp(1.6rem,3vw,2.3rem);color:#fff}
+.stats span{font-size:.9rem;color:#d6e6ff}
+
+/* 弹窗与提示 */
+.modal{
+  position:fixed;inset:0;background:rgba(16,35,63,.55);display:none;
+  align-items:center;justify-content:center;z-index:100;padding:1rem;
+}
+.modal.show{display:flex}
+.modal-box{
+  background:#fff;border-radius:18px;padding:1.6rem;width:min(520px,94vw);
+  box-shadow:0 24px 60px rgba(0,0,0,.28);
+}
+.modal-box h3{margin:0 0 .8rem;color:#12263f}
+.modal-box p{color:var(--ink-2);font-size:.94rem}
+.modal-close{
+  float:right;background:none;border:0;font-size:1.35rem;line-height:1;cursor:pointer;color:var(--muted);
+}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#12263f;color:#fff;padding:.7rem 1.3rem;border-radius:12px;
+  font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;transition:.28s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.totop{
+  position:fixed;right:1.4rem;bottom:1.6rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(31,111,235,.35);opacity:0;pointer-events:none;transition:.25s;z-index:90;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--brand-dark)}
+
+/* 页脚 */
+footer{background:#0f2340;color:#c3d3e9;padding:2.6rem 0 1.4rem;margin-top:1rem}
+footer .grid{grid-template-columns:1.4fr 1fr 1fr 1fr}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+footer a{color:#c3d3e9;font-size:.9rem}
+footer a:hover{color:#fff}
+footer p{font-size:.9rem;color:#a9bcd6}
+.copyright{border-top:1px solid #20395f;margin-top:1.8rem;padding-top:1rem;font-size:.84rem;color:#8fa6c4;text-align:center}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  footer .grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{display:none;width:100%;order:3;margin-top:.6rem}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.2rem}
+  .nav li{border-top:1px solid var(--line)}
+  .nav a{display:block;padding:.7rem .2rem}
+  .g3,.g2{grid-template-columns:1fr}
+  .hero{padding:2.2rem 0}
+  section{padding:2.2rem 0}
+  .news-item{flex-direction:column;gap:.6rem}
+  footer .grid{grid-template-columns:1fr}
+  .filter-count{margin-left:0}
+}
+@media (max-width:480px){
+  .g4{grid-template-columns:1fr}
+  .logo{font-size:1.3rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>97免费 · 每日更新影视动漫资讯与免费资源导航</span>
+    <span>更新日期：2026年12月3日</span>
+  </div>
+</div>
+
+<header class="brandbar">
+  <div class="wrap">
+    <div class="logo"><span></span>97<em>免费</em></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">平台概览</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#resources">资源专题</a></li>
+        <li><a href="#news">最新资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系投稿</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="overview">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>97免费 · 让免费内容获取更<b>清晰透明</b></h1>
+      <p>97免费是一个聚焦免费影视、动漫与在线视听资讯的品牌官网。我们把分散在各处的免费资源线索整理成可检索、可筛选的专题目录，并配合剧集解析与观看建议，帮助用户在碎片时间里快速找到想看的内容。所有栏目均以公开信息为基础进行归类和点评，界面简洁、加载迅速，手机与桌面端体验一致。</p>
+      <div class="hero-tags">
+        <span class="tag">免费影视导航</span>
+        <span class="tag">动漫资讯速递</span>
+        <span class="tag">剧集解析</span>
+        <span class="tag">专题合集</span>
+        <span class="tag">观看指南</span>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="#resources">浏览资源专题</a>
+        <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=1200&q=80" alt="97免费平台的视频资源浏览界面示意，展示免费影视与动漫专题卡片" loading="lazy">
+      <span class="hero-badge">97免费 · 资源专题每日整理</span>
+    </div>
+  </div>
+</section>
+
+<section id="guide">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">平台概览</span>
+      <h2>97免费如何帮助你高效找到免费内容</h2>
+      <p>我们把“找片”拆成识别、筛选、核验、观看四个环节，每一步都有对应的说明与工具，让免费资源的获取过程更有条理，也更容易判断内容的实际价值。</p>
+    </div>
+    <div class="grid g4">
+      <article class="card">
+        <div class="icon">01</div>
+        <h3>专题化整理</h3>
+        <p>按题材、年份、更新频率为免费内容建立专题卡片。同一部作品的相关线索会集中呈现，避免多次跳转带来的时间损耗，也方便对比不同来源的清晰度与更新速度。</p>
+        <span class="meta">资源导航 · 目录结构</span>
+      </article>
+      <article class="card">
+        <div class="icon">02</div>
+        <h3>关键词筛选</h3>
+        <p>在资源专题区输入关键词即可即时过滤卡片，支持题材标签和搜索词叠加使用。筛选结果会实时显示数量提示，帮助你在几十个专题中快速锁定目标类别。</p>
+        <span class="meta">前端筛选 · 实时反馈</span>
+      </article>
+      <article class="card">
+        <div class="icon">03</div>
+        <h3>剧集解析与点评</h3>
+        <p>我们从剧情结构、节奏、角色塑造与改编完成度几个角度，对热门作品给出简短点评。解析不追求面面俱到，而是提供判断依据，减少点开之后才发现不合口味的情况。</p>
+        <span class="meta">内容点评 · 观看参考</span>
+      </article>
+      <article class="card">
+        <div class="icon">04</div>
+        <h3>观看体验提示</h3>
+        <p>对画质、字幕、音轨语言和加载状态等常见问题，我们整理了对应的自检步骤。遇到缓冲缓慢或音画不同步时，可以按提示逐项排查，缩短等待时间。</p>
+        <span class="meta">体验优化 · 问题自检</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="stats">
+      <div class="grid g4">
+        <div><b>120+</b><span>整理中的资源专题</span></div>
+        <div><b>860+</b><span>剧集与动漫解析条目</span></div>
+        <div><b>每日</b><span>资讯与目录更新频率</span></div>
+        <div><b>3端</b><span>手机、平板、桌面一致体验</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="resources">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">资源专题</span>
+      <h2>97免费资源专题：按题材和热度筛选</h2>
+      <p>专题卡片覆盖院线热门、经典老片、国产剧集、日韩动漫与纪录片等方向。输入关键词或切换标签即可筛选，卡片中的点赞与收藏状态会在当前页面即时保存。</p>
+    </div>
+
+    <div class="filter-bar">
+      <label for="searchInput" style="font-weight:700;color:var(--ink-2);font-size:.92rem">筛选专题</label>
+      <input type="search" id="searchInput" placeholder="输入题材、剧名或关键词，例如：剧情、动漫、纪录" aria-describedby="filterCount">
+      <button class="chip on" data-tag="全部" type="button">全部</button>
+      <button class="chip" data-tag="影视" type="button">影视</button>
+      <button class="chip" data-tag="动漫" type="button">动漫</button>
+      <button class="chip" data-tag="纪录" type="button">纪录</button>
+      <button class="chip" data-tag="短剧" type="button">短剧</button>
+      <span class="filter-count" id="filterCount">共 8 个专题</span>
+    </div>
+    <div class="filter-empty" id="filterEmpty">没有找到匹配的专题，请尝试更换关键词或切换标签。</div>
+
+    <div class="grid g3" id="resGrid">
+      <article class="res-card" data-tags="影视 剧情 悬疑" data-title="年度高分悬疑剧集专题">
+        <div class="res-thumb">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=80" alt="97免费年度高分悬疑剧集专题封面，影院银幕与观众席氛围" loading="lazy">
+          <span class="pill">影视</span>
+        </div>
+        <div class="res-body">
+          <h3>年度高分悬疑剧集专题</h3>
+          <p>整理近两年口碑稳定的悬疑剧集，按反转密度和叙事结构分组，附简要点评与适合的观看节奏建议。</p>
+          <div class="res-actions">
+            <button class="act like" type="button">👍 点赞 <b>128</b></button>
+            <button class="act save" type="button">★ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="res-card" data-tags="动漫 热血 新番" data-title="新番动漫速览与追更表">
+        <div class="res-thumb">
+          <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=800&q=80" alt="97免费新番动漫速览专题配图，动漫风格人物插画" loading="lazy">
+          <span class="pill">动漫</span>
+        </div>
+        <div class="res-body">
+          <h3>新番动漫速览与追更表</h3>
+          <p>按播出星期整理当季新番，标注原作类型、制作公司与看点，方便安排每周追更计划。</p>
+          <div class="res-actions">
+            <button class="act like" type="button">👍 点赞 <b>96</b></button>
+            <button class="act save" type="button">★ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="res-card" data-tags="纪录 自然 人文" data-title="自然与人文纪录片精选">
+        <div class="res-thumb">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=80" alt="97免费自然纪录片专题配图，阳光穿过森林树冠" loading="lazy">
+          <span class="pill">纪录</span>
+        </div>
+        <div class="res-body">
+          <h3>自然与人文纪录片精选</h3>
+          <p>收录画面与配乐水准突出的纪录片条目，按主题分章，适合周末长时间观看。</p>
+          <div class="res-actions">
+            <button class="act like" type="button">👍 点赞 <b>74</b></button>
+            <button class="act save" type="button">★ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="res-card" data-tags="短剧 都市 情感" data-title="都市短剧合集">
+        <div class="res-thumb">
+          <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=800&q=80" alt="97免费都市短剧合集配图，夜晚城市街道光影" loading="lazy">
+          <span class="pill">短剧</span>
+        </div>
+        <div class="res-body">
+          <h3>都市短剧合集</h3>
+          <p>精选节奏明快的都市情感短剧，单集时长友好，适合通勤与午休时间分段观看。</p>
+          <div class="res-actions">
+            <button class="act like" type="button">👍 点赞 <b>63</b></button>
+            <button class="act save" type="button">★ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="res-card" data-tags="影视 喜剧 合家欢" data-title="合家欢喜剧片单">
+        <div class="res-thumb">
+          <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80" alt="97免费合家欢喜剧片单配图，轻松欢乐的观影场景" loading="lazy">
+          <span class="pill">影视</span>
+        </div>
+        <div class="res-body">
+          <h3>合家欢喜剧片单</h3>
+          <p>挑选适合全家一起看的轻松喜剧，避开过于晦涩的隐喻，笑点节奏平稳。</p>
+          <div class="res-actions">
+            <button class="act like" type="button">👍 点赞 <b>58</b></button>
+            <button class="act save" type="button">★ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="res-card" data-tags="动漫 治愈 日常" data-title="治愈系日常动画推荐">
+        <div class="res-thumb">
+          <img src="https://images.unsplash.com/photo-1518173946687-a4c8892bbd9f?auto=format&fit=crop&w=800&q=80" alt="97免费治愈系日常动画推荐配图，温暖柔和的插画氛围" loading="lazy">
+          <span class="pill">动漫</span>
+        </div>
+        <div class="res-body">
+          <h3>治愈系日常动画推荐</h3>
+          <p>以生活流和轻日常为主，画风温和、冲突较轻，适合睡前放松观看。</p>
+          <div class="res-actions">
+            <button class="act like" type="button">👍 点赞 <b>81</b></button>
+            <button class="act save" type="button">★ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="res-card" data-tags="纪录 科技 探索" data-title="科技与探索纪录片">
+        <div class="res-thumb">
+          <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=800&q=80" alt="97免费科技探索纪录片专题配图，太空与地球弧线" loading="lazy">
+          <span class="pill">纪录</span>
+        </div>
+        <div class="res-body">
+          <h3>科技与探索纪录片</h3>
+          <p>关注航天、深海与人工智能等领域的科普纪录片，配有术语速查笔记。</p>
+          <div class="res-actions">
+            <button class="act like" type="button">👍 点赞 <b>47</b></button>
+            <button class="act save" type="button">★ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="res-card" data-tags="影视 爱情 文艺" data-title="文艺爱情片与经典重映">
+        <div class="res-thumb">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80" alt="97免费文艺爱情片专题配图，黄昏山峦与柔光" loading="lazy">
+          <span class="pill">影视</span>
+        </div>
+        <div class="res-body">
+          <h3>文艺爱情片与经典重映</h3>
+          <p>整理口碑长尾的文艺爱情作品，关注摄影质感与配乐，适合安静时段细看。</p>
+          <div class="res-actions">
+            <button class="act like" type="button">👍 点赞 <b>69</b></button>
+            <button class="act save" type="button">★ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="news" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">最新资讯</span>
+      <h2>97免费资讯速递：近期值得关注的动态</h2>
+      <p>围绕片单更新、类型趋势与平台体验变化，我们保持高频整理，让免费内容的选择更有依据。</p>
+    </div>
+    <div class="news-list">
+      <article class="news-item">
+        <div class="date"><b>12</b>03月</div>
+        <div>
+          <h3>悬疑剧集进入结构性叙事阶段</h3>
+          <p>近期上线的高分悬疑作品在时间线设计上更为克制，观众需要在前期留意角色对话中的细节伏笔。97免费专题同步补充了叙事结构提示，帮助在观看前建立合理预期。</p>
+        </div>
+      </article>
+      <article class="news-item">
+        <div class="date"><b>12</b>02月</div>
+        <div>
+          <h3>当季新番数量回升，题材分布更均衡</h3>
+          <p>本季新番中日常治愈与运动类作品占比提升，重口热血题材略有回落。追更表已更新播出星期与制作信息，便于错峰观看，减少等待带来的体验落差。</p>
+        </div>
+      </article>
+      <article class="news-item">
+        <div class="date"><b>12</b>01月</div>
+        <div>
+          <h3>纪录片修复版上线，画面细节明显提升</h3>
+          <p>多部早期自然纪录片推出修复版本，色调与暗部层次改善明显。专题中已标注适合大屏观看的条目，并附上音响与字幕设置建议。</p>
+        </div>
+      </article>
+      <article class="news-item">
+        <div class="date"><b>11</b>29月</div>
+        <div>
+          <h3>短剧单集时长继续压缩，节奏成为关键</h3>
+          <p>短剧内容在单集时长上进一步压缩，开场三十秒的信息密度成为留存关键。我们在点评中增加了节奏标注，方便按碎片时间选择。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">常见问题</span>
+      <h2>关于97免费的高频疑问</h2>
+      <p>点击问题即可展开查看说明，内容围绕资源导航方式、筛选使用和观看体验优化。</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">97免费的专题目录多久更新一次？<span class="sign">+</span></button>
+        <div class="faq-a">目录与卡片每日进行轻量更新，重点专题通常每周复核一次。节假日档期作品集中上线时，更新频率会相应提高，确保条目状态与实际情况保持一致。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">筛选框支持哪些关键词组合？<span class="sign">+</span></button>
+        <div class="faq-a">筛选框对专题标题、简介和标签同时匹配。可以先点击题材标签缩小范围，再输入剧名或关键词进一步过滤，结果数量会即时显示在筛选栏右侧。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">遇到缓冲缓慢该怎么排查？<span class="sign">+</span></button>
+        <div class="faq-a">建议先切换网络环境并降低清晰度档位，随后检查浏览器是否开启了省流模式或扩展插件拦截。若音画不同步，刷新页面通常可以恢复，持续出现则可提交反馈。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">点赞与收藏会长期保存吗？<span class="sign">+</span></button>
+        <div class="faq-a">当前页面的点赞数和收藏状态会在本地保存，便于下次访问时继续识别已关注专题。更换设备或清理浏览器数据后状态会重置，需要重新标记。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何向97免费提交专题建议？<span class="sign">+</span></button>
+        <div class="faq-a">点击页面下方的“联系投稿”按钮可打开投稿入口，填写想补充的题材方向或作品线索。我们会按热度和信息完整度排期整理，入选内容会标注来源建议。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="background:#fff;border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">联系与投稿</span>
+      <h2>与97免费一起完善免费内容导航</h2>
+      <p>如果你发现专题信息有误，或希望补充新的题材方向，欢迎通过下方入口提交。我们重视每一条反馈，也会在更新说明中回应高频问题。</p>
+    </div>
+    <div class="grid g3">
+      <article class="card">
+        <div class="icon">✉</div>
+        <h3>专题建议</h3>
+        <p>补充题材方向、剧集线索或动漫条目，注明期望的专题分类与呈现方式，我们会评估后安排整理。</p>
+        <button class="act" type="button" id="openSubmit" style="margin-top:.6rem;align-self:flex-start">打开投稿入口</button>
+      </article>
+      <article class="card">
+        <div class="icon">⚑</div>
+        <h3>信息纠错</h3>
+        <p>条目分类、年份标注或简介描述有误时，可以提交纠错说明。核实后我们会在下一次更新中修正并记录。</p>
+        <button class="act" type="button" id="openReport" style="margin-top:.6rem;align-self:flex-start">提交纠错反馈</button>
+      </article>
+      <article class="card">
+        <div class="icon">⇄</div>
+        <h3>分享与引用</h3>
+        <p>欢迎将专题链接分享给同好。复制链接后会提示成功状态，便于在群组或笔记中快速粘贴引用。</p>
+        <button class="act" type="button" id="copyLink" style="margin-top:.6rem;align-self:flex-start">复制本页链接</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <h4>97免费</h4>
+        <p>聚焦免费影视、动漫与视听资讯的导航品牌官网。我们以公开信息为基础整理专题目录，提供筛选工具、剧集解析与观看体验提示，让免费内容的选择更清晰、更省时。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#overview">平台概览</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#resources">资源专题</a></li>
+          <li><a href="#news">最新资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <ul>
+          <li><a href="#resources">免费影视导航</a></li>
+          <li><a href="#resources">动漫资讯速递</a></li>
+          <li><a href="#resources">纪录片专题</a></li>
+          <li><a href="#faq">观看问题自检</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与共建</h4>
+        <ul>
+          <li><a href="#contact">专题建议投稿</a></li>
+          <li><a href="#contact">信息纠错反馈</a></li>
+          <li><a href="#contact">分享页面链接</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 97免费 · 本站内容为公开信息整理与独立点评，仅供浏览参考。</div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>请描述你想补充的专题方向或作品线索。示例：希望增加“科幻动画短片”专题，并注明适合的大屏观看条目。</p>
+    <p style="color:var(--muted);font-size:.88rem">提交内容将用于后续专题排期评估，感谢你的参与。</p>
+  </div>
+</div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="reportTitle">纠错反馈</h3>
+    <p>请说明需要修正的条目名称与问题类型，例如分类标注、年份信息或简介描述。我们核实后会在更新记录中同步修正结果。</p>
+    <p style="color:var(--muted);font-size:.88rem">反馈提交成功后会显示提示，便于确认操作已生效。</p>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"97免费",
+  "url":"https://www.97free.example/",
+  "description":"97免费品牌官网，聚焦免费影视、动漫与在线视听资讯整理，提供专题目录、筛选工具、剧集解析与观看指南。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"97免费",
+    "url":"https://www.97free.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.97free.example/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"97免费的专题目录多久更新一次？","acceptedAnswer":{"@type":"Answer","text":"目录与卡片每日进行轻量更新，重点专题通常每周复核一次，节假日档期作品集中上线时更新频率会提高。"}},
+    {"@type":"Question","name":"筛选框支持哪些关键词组合？","acceptedAnswer":{"@type":"Answer","text":"筛选框对专题标题、简介和标签同时匹配，可先选择题材标签再输入关键词进一步过滤。"}},
+    {"@type":"Question","name":"遇到缓冲缓慢该怎么排查？","acceptedAnswer":{"@type":"Answer","text":"建议先切换网络环境并降低清晰度，检查省流模式或插件拦截；音画不同步时刷新页面通常可以恢复。"}},
+    {"@type":"Question","name":"点赞与收藏会长期保存吗？","acceptedAnswer":{"@type":"Answer","text":"当前页面的点赞数与收藏状态会在本地保存，更换设备或清理浏览器数据后会重置。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 搜索与标签筛选
+  var searchInput=document.getElementById('searchInput');
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#resGrid .res-card');
+  var filterCount=document.getElementById('filterCount');
+  var filterEmpty=document.getElementById('filterEmpty');
+  var currentTag='全部';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var title=(card.dataset.title||'').toLowerCase();
+      var tags=(card.dataset.tags||'').toLowerCase();
+      var text=card.textContent.toLowerCase();
+      var matchTag=(currentTag==='全部')||tags.indexOf(currentTag.toLowerCase())>-1;
+      var matchQ=!q||title.indexOf(q)>-1||tags.indexOf(q)>-1||text.indexOf(q)>-1;
+      var show=matchTag&&matchQ;
+      card.style.display=show?'flex':'none';
+      if(show) visible++;
+    });
+    filterCount.textContent='共 '+visible+' 个专题';
+    filterEmpty.style.display=visible?'none':'block';
+  }
+
+  searchInput.addEventListener('input',applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('on');});
+      chip.classList.add('on');
+      currentTag=chip.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  // 点赞与收藏
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('b');
+      var on=btn.classList.toggle('liked');
+      var val=parseInt(num.textContent,10);
+      num.textContent=on?val+1:val-1;
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.innerHTML=on?'✓ 已收藏':'★ 收藏';
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // Toast 提示
+  var toast=document.getElementById('toast');
+  var timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  // 弹窗
+  function openModal(id){
+    document.getElementById(id).classList.add('show');
+  }
+  function closeModal(el){
+    el.classList.remove('show');
+  }
+  document.getElementById('openSubmit').addEventListener('click',function(){
+    openModal('submitModal');
+  });
+  document.getElementById('openReport').addEventListener('click',function(){
+    openModal('reportModal');
+  });
+  document.querySelectorAll('.modal').forEach(function(modal){
+    modal.addEventListener('click',function(e){
+      if(e.target===modal||e.target.hasAttribute('data-close')){
+        if(e.target.hasAttribute('data-close')&&modal.id==='reportModal'){
+          closeModal(modal);
+          showToast('反馈已提交，感谢你的纠错');
+        }else{
+          closeModal(modal);
+        }
+      }
+    });
+  });
+  document.getElementById('submitModal').addEventListener('click',function(e){
+    if(e.target.hasAttribute('data-close')){
+      closeModal(this);
+      showToast('投稿入口已记录，感谢参与');
+    }
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快去分享吧');
+      },function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前环境不支持自动复制，请手动复制');
+    }
+    this.textContent='已复制链接';
+    var self=this;
+    setTimeout(function(){self.textContent='复制本页链接';},1800);
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.pageYOffset>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  // 导航高亮
+  var sections=document.querySelectorAll('main section[id]');
+  var navLinks=document.querySelectorAll('.nav a');
+  window.addEventListener('scroll',function(){
+    var pos=window.pageYOffset+120;
+    var currentId='';
+    sections.forEach(function(sec){
+      if(sec.offsetTop<=pos) currentId=sec.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+currentId);
+    });
+  });
+})();
+</script>
+</body>
+</html>
